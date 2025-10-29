@@ -10,6 +10,10 @@ and includes styling for all basic page elements. Demo images* are courtesy of
 regularjane, an incredibly talented photographer friend of mine. Be sure to
 check out more of her work over at deviantART:
 
+
+
+test
+
 http://regularjane.deviantart.com/
 
 (* = Not included! Only meant for use with my own on-site demo, so please do NOT download
@@ -34,4 +38,5 @@ Credits:
 
 	Other:
 		jQuery (jquery.com)
+
 		Responsive Tools (github.com/ajlkn/responsive-tools)
